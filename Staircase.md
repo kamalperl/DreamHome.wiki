@@ -1,0 +1,1 @@
+![Staircase](https://github.com/kamalperl/DreamHome/blob/master/images/Staircase.png)
