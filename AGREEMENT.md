@@ -98,4 +98,4 @@ S.No | WORK| AMOUNT
 16.|Vaskal window fixing|Rs.10,000-00
 17.|Parapet Wall|	Rs.10,000-00
 18.|Final Bill|	Rs.26,500-00
-* | TOTAL | Rs. 6,61,500.00
+19 | TOTAL | Rs. 6,61,500.00
