@@ -76,3 +76,26 @@ S.No|Milestones|% PaymentAmount|Rough Timelines
 6| After completion of Brick Work,Plastering, Electrical & Plumbing| 20%| 933,000| 
 7| After completion of Doors & Paintings |20%| 933,000| 
 8| After handing over|5%| 233,250| 
+
+## SAMPLE PAYMENT
+S.No | WORK| AMOUNT
+--|----|------
+1.|Advance Amount|Rs.30,000-00
+2.|Footing Concrete|Rs.28,000-00
+3.|Plinth Concrete|	Rs.48,000-00
+4.|G.F. Lintel Level|Rs.25,000-00
+5.|G.F.Roof Level|Rs.65,000-00
+6.|G.F. Plastering|	Rs.21,000-00
+7.|F.F. Lintel Level|Rs.35,000-00
+8.|F.F. Roof Level|	Rs.65,000-00
+9.|S.F. Lintel Level|Rs.40,000-00
+10.|S.F. Roof Level|Rs.70,000-00
+11.|F.F. Internal Plastering	|	Rs.40,000-00
+12.|S.F. Internal Plastering	|	Rs.45,000-00
+13.|Outside Plastering+Elevation |	Rs.68,000-00
+14.|Roof Muddi|	Rs.10,000-00
+15.|Compound Wall+Gate+Drainage+OS Concrete|	Rs.25,000-00
+16.|Vaskal window fixing|Rs.10,000-00
+17.|Parapet Wall|	Rs.10,000-00
+18.|Final Bill|	Rs.26,500-00
+ | TOTAL | Rs. 6,61,500.00
